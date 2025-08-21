@@ -1,0 +1,31 @@
+ .header{
+    margin:0;
+    height: 300px;
+    /* background-color: salmon; */
+    background-image: url('./../images/islamic.jpg');
+    /* background-size: cover; */
+    /* background-size: contain; */
+    background-repeat: no-repeat;
+    background-size: 300px;
+ }
+ h1{
+    color: aquamarine;
+    text-decoration: overline;
+ }
+ .second{
+    /* display: none; */
+    /* visibility: hidden; */
+ }
+ .blog{
+    font-family: 'Courier New', Courier, monospace;
+    border: 5px solid salmon;
+    margin: 20px;
+    padding: 10px;
+    box-shadow: 10px 20px 15px blueviolet;
+ }
+ .elit{
+    border: 2px solid red;
+    display: inline-block;
+    margin: 20px;
+    padding: 20px;
+ }
